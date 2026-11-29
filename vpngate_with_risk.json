@@ -2186,13 +2186,13 @@
             "geoname_id": 1843561
           },
           "location": {
-            "latitude": 37.5303,
-            "longitude": 126.6533,
+            "latitude": 37.5929,
+            "longitude": 126.688,
             "accuracy_radius": 10,
             "time_zone": "Asia/Seoul"
           },
           "postal": {
-            "code": "22741"
+            "code": "226"
           },
           "asn": {
             "number": 4766,
@@ -2610,11 +2610,37 @@
               "zh-CN": "亚洲"
             }
           },
+          "city": {
+            "name": "Minaminagasaki",
+            "names": {
+              "en": "Minaminagasaki",
+              "ja": "南長崎"
+            },
+            "geoname_id": 10866033
+          },
+          "subdivision": {
+            "iso_code": "13",
+            "name": "Tokyo",
+            "names": {
+              "de": "Tokio",
+              "en": "Tokyo",
+              "es": "Tokio",
+              "fr": "Préfecture de Tokyo",
+              "ja": "東京都",
+              "pt-BR": "Tóquio",
+              "ru": "Токио",
+              "zh-CN": "东京都"
+            },
+            "geoname_id": 1850144
+          },
           "location": {
-            "latitude": 35.69,
-            "longitude": 139.69,
-            "accuracy_radius": 200,
+            "latitude": 35.7309,
+            "longitude": 139.6879,
+            "accuracy_radius": 100,
             "time_zone": "Asia/Tokyo"
+          },
+          "postal": {
+            "code": "171-0051"
           },
           "asn": {
             "number": 2519,
@@ -4174,39 +4200,11 @@
               "zh-CN": "亚洲"
             }
           },
-          "city": {
-            "name": "Hwaseong-si",
-            "names": {
-              "en": "Hwaseong-si",
-              "ja": "華城市",
-              "ru": "Хвасон",
-              "zh-CN": "华城市"
-            },
-            "geoname_id": 1843847
-          },
-          "subdivision": {
-            "iso_code": "41",
-            "name": "Gyeonggi-do",
-            "names": {
-              "de": "Gyeonggi-do",
-              "en": "Gyeonggi-do",
-              "es": "Gyeonggi-do",
-              "fr": "Gyeonggi-do",
-              "ja": "京畿道",
-              "pt-BR": "Gyeonggi-do",
-              "ru": "Кёнгидо",
-              "zh-CN": "京畿道"
-            },
-            "geoname_id": 1841610
-          },
           "location": {
-            "latitude": 37.2072,
-            "longitude": 126.8168,
-            "accuracy_radius": 20,
+            "latitude": 37.5112,
+            "longitude": 126.9741,
+            "accuracy_radius": 200,
             "time_zone": "Asia/Seoul"
-          },
-          "postal": {
-            "code": "18261"
           },
           "asn": {
             "number": 4766,
@@ -6092,7 +6090,7 @@
           "location": {
             "latitude": 47.5,
             "longitude": 19.0412,
-            "accuracy_radius": 20,
+            "accuracy_radius": 100,
             "time_zone": "Europe/Budapest"
           },
           "postal": {
@@ -7930,7 +7928,7 @@
           "location": {
             "latitude": 10.822,
             "longitude": 106.6257,
-            "accuracy_radius": 5,
+            "accuracy_radius": 50,
             "time_zone": "Asia/Ho_Chi_Minh"
           },
           "postal": {
@@ -8615,42 +8613,42 @@
             }
           },
           "city": {
-            "name": "Ho Chi Minh City",
+            "name": "Da Nang",
             "names": {
-              "de": "Ho-Chi-Minh-Stadt",
-              "en": "Ho Chi Minh City",
-              "es": "Ciudad Ho Chi Minh",
-              "fr": "HCMV",
-              "ja": "ホーチミン市",
-              "pt-BR": "Cidade de Ho Chi Minh",
-              "ru": "Хошимин",
-              "zh-CN": "胡志明市"
+              "de": "Đà Nẵng",
+              "en": "Da Nang",
+              "es": "Da Nang",
+              "fr": "Đà Nẵng",
+              "ja": "ダナン",
+              "pt-BR": "Danang",
+              "ru": "Дананг",
+              "zh-CN": "岘港"
             },
-            "geoname_id": 1566083
+            "geoname_id": 1583992
           },
           "subdivision": {
-            "iso_code": "SG",
-            "name": "Ho Chi Minh",
+            "iso_code": "DN",
+            "name": "Da Nang",
             "names": {
-              "de": "Ho-Chi-Minh-Stadt",
-              "en": "Ho Chi Minh",
-              "es": "Ciudad Ho Chi Minh",
-              "fr": "Saigon",
-              "ja": "ホーチミン市",
-              "pt-BR": "Cidade de Ho Chi Minh",
-              "ru": "Хо Ши Мин",
-              "zh-CN": "胡志明市"
+              "de": "Đà Nẵng",
+              "en": "Da Nang",
+              "es": "Đà Nẵng",
+              "fr": "Đà Nẵng",
+              "ja": "ダナン",
+              "pt-BR": "Da Nang",
+              "ru": "Да-Нанг",
+              "zh-CN": "岘港市"
             },
-            "geoname_id": 1580578
+            "geoname_id": 1905468
           },
           "location": {
-            "latitude": 10.822,
-            "longitude": 106.6257,
+            "latitude": 16.0685,
+            "longitude": 108.2215,
             "accuracy_radius": 200,
             "time_zone": "Asia/Ho_Chi_Minh"
           },
           "postal": {
-            "code": "700000"
+            "code": "550000"
           },
           "asn": {
             "number": 18403,
@@ -8931,41 +8929,11 @@
               "zh-CN": "亚洲"
             }
           },
-          "city": {
-            "name": "Incheon",
-            "names": {
-              "de": "Incheon",
-              "en": "Incheon",
-              "es": "Inchon",
-              "fr": "Incheon",
-              "ja": "仁川広域市",
-              "pt-BR": "Incheon",
-              "ru": "Инчхон",
-              "zh-CN": "仁川广域市"
-            },
-            "geoname_id": 1843564
-          },
-          "subdivision": {
-            "iso_code": "28",
-            "name": "Incheon",
-            "names": {
-              "de": "Incheon",
-              "en": "Incheon",
-              "es": "Incheon",
-              "fr": "Incheon",
-              "ja": "仁川",
-              "pt-BR": "Incheon"
-            },
-            "geoname_id": 1843561
-          },
           "location": {
-            "latitude": 37.4676,
-            "longitude": 126.62,
-            "accuracy_radius": 10,
+            "latitude": 37.5112,
+            "longitude": 126.9741,
+            "accuracy_radius": 200,
             "time_zone": "Asia/Seoul"
-          },
-          "postal": {
-            "code": "223"
           },
           "asn": {
             "number": 4766,
@@ -9166,7 +9134,7 @@
           "location": {
             "latitude": 37.4103,
             "longitude": 127.2632,
-            "accuracy_radius": 20,
+            "accuracy_radius": 10,
             "time_zone": "Asia/Seoul"
           },
           "postal": {
@@ -9175,7 +9143,7 @@
           "asn": {
             "number": 4766,
             "organization": "Korea Telecom",
-            "network": "210.95.168.0/21"
+            "network": "210.95.168.0/22"
           }
         }
       },
@@ -12142,37 +12110,11 @@
               "zh-CN": "亚洲"
             }
           },
-          "city": {
-            "name": "Goyang-si",
-            "names": {
-              "en": "Goyang-si",
-              "ru": "Коян"
-            },
-            "geoname_id": 1842485
-          },
-          "subdivision": {
-            "iso_code": "41",
-            "name": "Gyeonggi-do",
-            "names": {
-              "de": "Gyeonggi-do",
-              "en": "Gyeonggi-do",
-              "es": "Gyeonggi-do",
-              "fr": "Gyeonggi-do",
-              "ja": "京畿道",
-              "pt-BR": "Gyeonggi-do",
-              "ru": "Кёнгидо",
-              "zh-CN": "京畿道"
-            },
-            "geoname_id": 1841610
-          },
           "location": {
-            "latitude": 37.6792,
-            "longitude": 126.8183,
-            "accuracy_radius": 10,
+            "latitude": 37.5112,
+            "longitude": 126.9741,
+            "accuracy_radius": 200,
             "time_zone": "Asia/Seoul"
-          },
-          "postal": {
-            "code": "103"
           },
           "asn": {
             "number": 4766,
@@ -12862,13 +12804,13 @@
             "geoname_id": 1853904
           },
           "location": {
-            "latitude": 34.6802,
-            "longitude": 135.5029,
+            "latitude": 34.6892,
+            "longitude": 135.4899,
             "accuracy_radius": 200,
             "time_zone": "Asia/Tokyo"
           },
           "postal": {
-            "code": "541-0051"
+            "code": "550-0001"
           },
           "asn": {
             "number": 55392,
@@ -15281,39 +15223,40 @@
             }
           },
           "city": {
-            "name": "Sejong",
+            "name": "Daejeon",
             "names": {
-              "de": "Sejong",
-              "en": "Sejong",
-              "es": "Sejong",
-              "fr": "Sejong",
-              "ja": "世宗",
-              "pt-BR": "Sejong",
-              "ru": "Сежон"
+              "de": "Daejeon",
+              "en": "Daejeon",
+              "es": "Daejeon",
+              "fr": "Daejeon",
+              "ja": "大田広域市",
+              "pt-BR": "Daejeon",
+              "ru": "Тэджон",
+              "zh-CN": "大田广域市"
             },
-            "geoname_id": 11523293
+            "geoname_id": 1835235
           },
           "subdivision": {
-            "iso_code": "50",
-            "name": "Sejong-si",
+            "iso_code": "30",
+            "name": "Daejeon",
             "names": {
-              "de": "Sejong-si",
-              "en": "Sejong-si",
-              "es": "Sejong-si",
-              "fr": "Sejong-si",
-              "ja": "世宗市",
-              "pt-BR": "Sejong-si"
+              "de": "Daejeon",
+              "en": "Daejeon",
+              "es": "Daejeon",
+              "fr": "Daejeon",
+              "ja": "大田",
+              "pt-BR": "Daejeon"
             },
-            "geoname_id": 8394437
+            "geoname_id": 1835224
           },
           "location": {
-            "latitude": 36.5916,
-            "longitude": 127.2916,
+            "latitude": 36.3566,
+            "longitude": 127.3849,
             "accuracy_radius": 100,
             "time_zone": "Asia/Seoul"
           },
           "postal": {
-            "code": "300"
+            "code": "35242"
           },
           "asn": {
             "number": 4766,
@@ -16024,13 +15967,13 @@
             "geoname_id": 1850144
           },
           "location": {
-            "latitude": 35.5652,
-            "longitude": 139.4641,
+            "latitude": 35.547,
+            "longitude": 139.4555,
             "accuracy_radius": 20,
             "time_zone": "Asia/Tokyo"
           },
           "postal": {
-            "code": "194-0041"
+            "code": "194-0031"
           },
           "asn": {
             "number": 2527,
@@ -16302,37 +16245,11 @@
               "zh-CN": "亚洲"
             }
           },
-          "city": {
-            "name": "Chungju",
-            "names": {
-              "en": "Chungju",
-              "ja": "忠州市",
-              "ru": "Чхунджу",
-              "zh-CN": "忠州市"
-            },
-            "geoname_id": 1845033
-          },
-          "subdivision": {
-            "iso_code": "43",
-            "name": "North Chungcheong",
-            "names": {
-              "de": "Nord-Chungcheong",
-              "en": "North Chungcheong",
-              "es": "Chungcheong del Norte",
-              "fr": "Chungcheong du Nord",
-              "ja": "忠清北道",
-              "pt-BR": "Chungcheong do Norte"
-            },
-            "geoname_id": 1845106
-          },
           "location": {
-            "latitude": 36.977,
-            "longitude": 127.926,
-            "accuracy_radius": 10,
+            "latitude": 37.5112,
+            "longitude": 126.9741,
+            "accuracy_radius": 200,
             "time_zone": "Asia/Seoul"
-          },
-          "postal": {
-            "code": "273"
           },
           "asn": {
             "number": 9943,
@@ -17696,8 +17613,8 @@
             "geoname_id": 1835327
           },
           "location": {
-            "latitude": 35.8723,
-            "longitude": 128.5924,
+            "latitude": 35.8588,
+            "longitude": 128.6077,
             "accuracy_radius": 20,
             "time_zone": "Asia/Seoul"
           },
@@ -18020,37 +17937,11 @@
               "zh-CN": "亚洲"
             }
           },
-          "city": {
-            "name": "Seongnam-si",
-            "names": {
-              "en": "Seongnam-si",
-              "ru": "Сеонгнам-Си"
-            },
-            "geoname_id": 1897000
-          },
-          "subdivision": {
-            "iso_code": "41",
-            "name": "Gyeonggi-do",
-            "names": {
-              "de": "Gyeonggi-do",
-              "en": "Gyeonggi-do",
-              "es": "Gyeonggi-do",
-              "fr": "Gyeonggi-do",
-              "ja": "京畿道",
-              "pt-BR": "Gyeonggi-do",
-              "ru": "Кёнгидо",
-              "zh-CN": "京畿道"
-            },
-            "geoname_id": 1841610
-          },
           "location": {
-            "latitude": 37.4331,
-            "longitude": 127.1377,
-            "accuracy_radius": 5,
+            "latitude": 37.5112,
+            "longitude": 126.9741,
+            "accuracy_radius": 200,
             "time_zone": "Asia/Seoul"
-          },
-          "postal": {
-            "code": "13332"
           },
           "asn": {
             "number": 4766,
@@ -18351,8 +18242,8 @@
             "geoname_id": 1845789
           },
           "location": {
-            "latitude": 35.8124,
-            "longitude": 127.1075,
+            "latitude": 35.8237,
+            "longitude": 127.1476,
             "accuracy_radius": 5,
             "time_zone": "Asia/Seoul"
           },
@@ -19220,38 +19111,11 @@
               "zh-CN": "亚洲"
             }
           },
-          "city": {
-            "name": "Yongin-si",
-            "names": {
-              "en": "Yongin-si",
-              "ru": "Юнгин",
-              "zh-CN": "龙仁市"
-            },
-            "geoname_id": 1832426
-          },
-          "subdivision": {
-            "iso_code": "41",
-            "name": "Gyeonggi-do",
-            "names": {
-              "de": "Gyeonggi-do",
-              "en": "Gyeonggi-do",
-              "es": "Gyeonggi-do",
-              "fr": "Gyeonggi-do",
-              "ja": "京畿道",
-              "pt-BR": "Gyeonggi-do",
-              "ru": "Кёнгидо",
-              "zh-CN": "京畿道"
-            },
-            "geoname_id": 1841610
-          },
           "location": {
-            "latitude": 37.2849,
-            "longitude": 127.1167,
-            "accuracy_radius": 10,
+            "latitude": 37.5112,
+            "longitude": 126.9741,
+            "accuracy_radius": 200,
             "time_zone": "Asia/Seoul"
-          },
-          "postal": {
-            "code": "169"
           },
           "asn": {
             "number": 4766,
@@ -19924,18 +19788,14 @@
             }
           },
           "city": {
-            "name": "Suwon",
+            "name": "Namyangju",
             "names": {
-              "de": "Suwon",
-              "en": "Suwon",
-              "es": "Suwon",
-              "fr": "Suwon",
-              "ja": "水原市",
-              "pt-BR": "Suwon",
-              "ru": "Сувон",
-              "zh-CN": "水原市"
+              "en": "Namyangju",
+              "ja": "南楊州市",
+              "ru": "Намянджу",
+              "zh-CN": "南杨州市"
             },
-            "geoname_id": 1835553
+            "geoname_id": 1897122
           },
           "subdivision": {
             "iso_code": "41",
@@ -19953,13 +19813,13 @@
             "geoname_id": 1841610
           },
           "location": {
-            "latitude": 37.2506,
-            "longitude": 127.0668,
-            "accuracy_radius": 20,
+            "latitude": 37.6334,
+            "longitude": 127.1282,
+            "accuracy_radius": 50,
             "time_zone": "Asia/Seoul"
           },
           "postal": {
-            "code": "166"
+            "code": "121"
           },
           "asn": {
             "number": 4766,
