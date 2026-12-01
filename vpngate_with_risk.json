@@ -9249,7 +9249,7 @@
           "asn": {
             "number": 7922,
             "organization": "Comcast Cable Communications, LLC",
-            "network": "174.160.128.0/17"
+            "network": "174.160.160.0/19"
           }
         }
       },
