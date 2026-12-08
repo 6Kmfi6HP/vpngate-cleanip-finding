@@ -1411,36 +1411,11 @@
               "zh-CN": "亚洲"
             }
           },
-          "city": {
-            "name": "Siheung-si",
-            "names": {
-              "en": "Siheung-si"
-            },
-            "geoname_id": 1837364
-          },
-          "subdivision": {
-            "iso_code": "41",
-            "name": "Gyeonggi-do",
-            "names": {
-              "de": "Gyeonggi-do",
-              "en": "Gyeonggi-do",
-              "es": "Gyeonggi-do",
-              "fr": "Gyeonggi-do",
-              "ja": "京畿道",
-              "pt-BR": "Gyeonggi-do",
-              "ru": "Кёнгидо",
-              "zh-CN": "京畿道"
-            },
-            "geoname_id": 1841610
-          },
           "location": {
-            "latitude": 37.3751,
-            "longitude": 126.7157,
-            "accuracy_radius": 5,
+            "latitude": 37.5112,
+            "longitude": 126.9741,
+            "accuracy_radius": 200,
             "time_zone": "Asia/Seoul"
-          },
-          "postal": {
-            "code": "150"
           },
           "asn": {
             "number": 4766,
@@ -2536,7 +2511,7 @@
           "location": {
             "latitude": 37.661,
             "longitude": 126.8324,
-            "accuracy_radius": 10,
+            "accuracy_radius": 20,
             "time_zone": "Asia/Seoul"
           },
           "postal": {
@@ -3815,7 +3790,7 @@
           "location": {
             "latitude": 20.861,
             "longitude": 106.679,
-            "accuracy_radius": 50,
+            "accuracy_radius": 100,
             "time_zone": "Asia/Bangkok"
           },
           "postal": {
@@ -6967,12 +6942,12 @@
             }
           },
           "city": {
-            "name": "Yoshioka",
+            "name": "Tomiya",
             "names": {
-              "en": "Yoshioka",
-              "ja": "吉岡"
+              "en": "Tomiya",
+              "ja": "富谷市"
             },
-            "geoname_id": 2110481
+            "geoname_id": 2110744
           },
           "subdivision": {
             "iso_code": "04",
@@ -6990,13 +6965,13 @@
             "geoname_id": 2111888
           },
           "location": {
-            "latitude": 38.4412,
-            "longitude": 140.8904,
-            "accuracy_radius": 200,
+            "latitude": 38.392,
+            "longitude": 140.8977,
+            "accuracy_radius": 10,
             "time_zone": "Asia/Tokyo"
           },
           "postal": {
-            "code": "981-3621"
+            "code": "981-3361"
           },
           "asn": {
             "number": 2516,
@@ -9542,7 +9517,7 @@
           "location": {
             "latitude": 35.3638,
             "longitude": 139.4763,
-            "accuracy_radius": 20,
+            "accuracy_radius": 10,
             "time_zone": "Asia/Tokyo"
           },
           "postal": {
@@ -9856,13 +9831,13 @@
             "geoname_id": 1838519
           },
           "location": {
-            "latitude": 35.1025,
-            "longitude": 129.0394,
+            "latitude": 35.0763,
+            "longitude": 129.0608,
             "accuracy_radius": 5,
             "time_zone": "Asia/Seoul"
           },
           "postal": {
-            "code": "48947"
+            "code": "491"
           },
           "asn": {
             "number": 4766,
@@ -10058,7 +10033,7 @@
           "location": {
             "latitude": 35.704,
             "longitude": 139.6713,
-            "accuracy_radius": 10,
+            "accuracy_radius": 20,
             "time_zone": "Asia/Tokyo"
           },
           "postal": {
@@ -11656,7 +11631,7 @@
           "location": {
             "latitude": 35.7025,
             "longitude": 139.997,
-            "accuracy_radius": 100,
+            "accuracy_radius": 20,
             "time_zone": "Asia/Tokyo"
           },
           "postal": {
@@ -12804,13 +12779,13 @@
             "geoname_id": 1853904
           },
           "location": {
-            "latitude": 34.6892,
-            "longitude": 135.4899,
+            "latitude": 34.6802,
+            "longitude": 135.5029,
             "accuracy_radius": 200,
             "time_zone": "Asia/Tokyo"
           },
           "postal": {
-            "code": "550-0001"
+            "code": "541-0051"
           },
           "asn": {
             "number": 55392,
@@ -17484,14 +17459,12 @@
             }
           },
           "city": {
-            "name": "Uruma",
+            "name": "Urasoe Shi",
             "names": {
-              "en": "Uruma",
-              "ja": "うるま市",
-              "ru": "Урума",
-              "zh-CN": "宇流麻市"
+              "en": "Urasoe Shi",
+              "ja": "浦添市"
             },
-            "geoname_id": 6822153
+            "geoname_id": 1849184
           },
           "subdivision": {
             "iso_code": "47",
@@ -17509,13 +17482,13 @@
             "geoname_id": 1854345
           },
           "location": {
-            "latitude": 26.3683,
-            "longitude": 127.8534,
+            "latitude": 26.2498,
+            "longitude": 127.7093,
             "accuracy_radius": 20,
             "time_zone": "Asia/Tokyo"
           },
           "postal": {
-            "code": "904-2201"
+            "code": "901-2100"
           },
           "asn": {
             "number": 2516,
@@ -18242,8 +18215,8 @@
             "geoname_id": 1845789
           },
           "location": {
-            "latitude": 35.8237,
-            "longitude": 127.1476,
+            "latitude": 35.8124,
+            "longitude": 127.1075,
             "accuracy_radius": 5,
             "time_zone": "Asia/Seoul"
           },
@@ -18817,36 +18790,41 @@
             }
           },
           "city": {
-            "name": "Higashimukōjima",
+            "name": "Matsudo",
             "names": {
-              "en": "Higashimukōjima",
-              "ja": "東向島"
+              "de": "Matsudo",
+              "en": "Matsudo",
+              "fr": "Matsudo",
+              "ja": "松戸市",
+              "pt-BR": "Matsudo",
+              "ru": "Мацудо",
+              "zh-CN": "松户市"
             },
-            "geoname_id": 10921401
+            "geoname_id": 1857553
           },
           "subdivision": {
-            "iso_code": "13",
-            "name": "Tokyo",
+            "iso_code": "12",
+            "name": "Chiba",
             "names": {
-              "de": "Tokio",
-              "en": "Tokyo",
-              "es": "Tokio",
-              "fr": "Préfecture de Tokyo",
-              "ja": "東京都",
-              "pt-BR": "Tóquio",
-              "ru": "Токио",
-              "zh-CN": "东京都"
+              "de": "Präfektur Chiba",
+              "en": "Chiba",
+              "es": "Prefectura de Chiba",
+              "fr": "préfecture de Chiba",
+              "ja": "千葉県",
+              "pt-BR": "Chiba",
+              "ru": "Тиба",
+              "zh-CN": "千叶县"
             },
-            "geoname_id": 1850144
+            "geoname_id": 2113014
           },
           "location": {
-            "latitude": 35.7357,
-            "longitude": 139.8253,
-            "accuracy_radius": 5,
+            "latitude": 35.7876,
+            "longitude": 139.9065,
+            "accuracy_radius": 10,
             "time_zone": "Asia/Tokyo"
           },
           "postal": {
-            "code": "131-0031"
+            "code": "271-0071"
           },
           "asn": {
             "number": 2527,
